@@ -27,6 +27,11 @@ first_close_ms), because the competition grades two different windows:
    sixteenths of the position). Verified with the REAL bot (faithful
    mini-harness, two identical runs): net PnL +$81.16 (366 scheduled
    actions, 358 filled, fees $20.36, max drawdown 0.29%, 0 rejected).
+   Official kit grade-local on this file (run after the merge,
+   --driver process, python3.13): net PnL 81163814 micro-USDC =
+   $81.163814 exact, 358 trades, fees $20.360629, max drawdown
+   0.2864111%, 0 rejected, status finished, valid true -- lab ==
+   official harness to the micro-USDC.
    At 2x fees: fee doubled alone (driver) +$60.20 (355 filled, fees
    $40.41, maxDD 0.36%); fee AND slippage doubled (lab) +$49.87 --
    the gate clears by a wide margin either way. The dev window
